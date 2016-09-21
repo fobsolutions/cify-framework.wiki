@@ -186,5 +186,7 @@ public class LoginPage extends PageObjects {
 ```
 
 @FindBy is used in Web and WebViews
+
 @AndroidFindBy is used in native Android applications
+
 @iOSFindBy is used in native iOS applications
