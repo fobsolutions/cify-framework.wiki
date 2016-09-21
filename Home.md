@@ -12,11 +12,17 @@ Cify Framework is part of a open source test automation framework called Cify. F
 ### Installation
 Add Gradle dependency to your project as following:
 
-> **Usage:**
+```
+repositories {
+    maven {
+        url "http://fobsolutions.bintray.com/io.cify"
+    }
+}
 
-> 
->TODO
->
+dependencies {
+    compile 'io.cify:cify-framework:1.0.0'
+}
+```
 ----------
 
 ### Actions
